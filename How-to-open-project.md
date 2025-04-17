@@ -1,6 +1,6 @@
 ## Previous requirements
  - Install [Visual Studio Community ](https://visualstudio.microsoft.com/es/vs/community/)
- - Install [Unity](https://unity.com/download) (Neneyotl was developed in Unity 2022.3.13f1 so it's recommended to use that version)
+ - Install [Unity](https://unity.com/download) (Tlatoani was developed in Unity 2022.3.13f1 so it's recommended to use that version)
 
 ## Open the project
 - Get the source code with `https://github.com/Kuvrot/Tlatoani.git` or Download it in `.zip`
